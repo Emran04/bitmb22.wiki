@@ -98,7 +98,7 @@ $_SESSION['username'] = "emran";
 আমরা যদি ব্রাউজার এর ডেভেলপার টুল ব্যবহার করে Resources টেব এর Cookies > localhost এ দেখি তাহলে PHPSESSID নামের
 cookie দেখতে পাব।
 
-![Image of Project1](https://github.com/Emran04/bitmb22/week2/day-1/screenshots/Screenshot_1.jpg)
+![Image of Project1](https://farm8.staticflickr.com/7338/27067005565_dcc9d5e9e2_b.jpg)
 
 এখন আমরা যদি অন্য কোন পেইজ এ $_SESSION['username'] কে দেখি তাহলে emran আউটপুট দেখাবে ।
 তবে এর আগে অবশ্যই session_start() করে নিতে হবে।
@@ -146,4 +146,4 @@ setcookie($name, $value, $expire);
 আমরা যদি আবার ব্রাউজার এর ডেভেলপার টুল ব্যবহার করে Resources টেব এর Cookies > localhost এ দেখি তাহলে user নামের
 cookie দেখতে পাব।
 
-![Image of Project2](https://github.com/Emran04/bitmb22/week2/day-1/screenshots/Screenshot_2.jpg)
+![Image of Project1](https://farm8.staticflickr.com/7298/26792392690_e856689a0c_b.jpg)
