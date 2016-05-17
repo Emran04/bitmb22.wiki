@@ -12,7 +12,7 @@
 
 এই ভেরিয়েবল গুলো নিয়ে কাজ করতে এদের আগে global লিখতে হয়না।
 
-### GET
+### $_GET
 
 এটি অ্যারে আকারে url এর মাধ্যমে বর্তমান স্ক্রিপ্ট এ ভেরিয়েবল গুলো পাঠায় ।
 
@@ -46,7 +46,7 @@ captureGet.php
 echo $_GET['username'];
 ```
 
-### POST
+### $_POST
 
 Post রিকুয়েস্ট অ্যারে আকারে যাবে কিন্তু url এ দেখাবেনা। তাই এটি সিকিউর ডাটা পাঠাতে বেশি ব্যবহার করা হয়।
 
@@ -98,7 +98,7 @@ $_SESSION['username'] = "emran";
 আমরা যদি ব্রাউজার এর ডেভেলপার টুল ব্যবহার করে Resources টেব এর Cookies > localhost এ দেখি তাহলে PHPSESSID নামের
 cookie দেখতে পাব।
 
-
+![Image of Project1](/week2/day-1/screenshots/Screenshot_1.jpg)
 
 এখন আমরা যদি অন্য কোন পেইজ এ $_SESSION['username'] কে দেখি তাহলে emran আউটপুট দেখাবে ।
 তবে এর আগে অবশ্যই session_start() করে নিতে হবে।
@@ -146,4 +146,4 @@ setcookie($name, $value, $expire);
 আমরা যদি আবার ব্রাউজার এর ডেভেলপার টুল ব্যবহার করে Resources টেব এর Cookies > localhost এ দেখি তাহলে user নামের
 cookie দেখতে পাব।
 
-scrrenshot
+![Image of Project2](/week2/day-1/screenshots/Screenshot_2.jpg)
