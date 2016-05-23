@@ -5,6 +5,8 @@
 
 কন্ট্রোল স্ট্রাকচার সাধারনত দুই ধরনের হতে পারে কন্ডিশনাল এবং লোপ ।
 
+## Conditional
+
 কন্ডিশনাল এর মধ্যে আছে।
 
 1. if
@@ -12,7 +14,7 @@
 3. if..else if...else..
 4. switch
 
-### if
+#### if
 
 কোন একটা স্টেটমেন্ট সত্যি হলে এই ব্লক এর কোড গুলো রান করবে ।
 
@@ -28,4 +30,118 @@ if( $a < 10 ) {
 output:
 ```
 a is less then 10
+```
+
+#### if..else..
+
+আমরা if ব্লক এর পর আর একটি else ব্লক যোগ করতে পারি যেটা if ব্লক সত্যি না হলে রান করবে।
+
+যেমন:
+
+```php
+$a = 15;
+
+if( $a < 10 ) {
+  echo "a is less then 10";
+} else {
+  echo "a is grater then 10";
+}
+```
+
+output:
+```
+a is grater then 10
+```
+
+#### if..elseif..else..
+
+আবার আমরা যদি চাই আরও কন্ডিশন যোগ করতে তাহলে else if ব্লক যোগ করব ।
+
+```php
+$a = 15;
+
+if( $a < 10 ) {
+  echo "a is less then 10";
+} elseif ( $a == 15 ) {
+  echo "a is equal to 15";
+} else {
+  echo "None of this";
+}
+```
+
+output:
+```
+a is equal to 15
+```
+#### Switch
+
+Switch if else এর মতই কাজ করে । যখন একটা ভেরিএবল কে বিভিন্ন ভেলুর সাথে তুলনা করতে হয় তখন আমরা switch ব্যবহার করতে পারি ।
+
+যেমন:
+
+```php
+$i = 1;
+switch ($i) {
+    case 0:
+        echo "i equals 0";
+        break;
+    case 1:
+        echo "i equals 1";
+        break;
+    case 2:
+        echo "i equals 2";
+        break;
+}
+```
+output:
+```
+i equals 1
+```
+
+## Loop
+
+#### While loop
+
+While loop এ যতক্ষণ পর্যন্ত কন্ডিশন সত্যি হবে ততক্ষণ পর্যন্ত ওই ব্লক এর কোড গুলো রান হতে থাকবে। আর যখন কন্ডিশন মিথ্যা হবে তখন লুপ শেষ হয়ে যাবে ।
+
+যেমনঃ
+```php
+$i = 1;
+while ($i <= 5) {
+    echo $i++ . "<br>";
+}
+```
+output:
+```
+1
+2
+3
+4
+5
+```
+
+#### For loop
+
+```
+for (expr1; expr2; expr3)
+    statement
+```
+
+For loop স্টেটমেন্ট এর ক্ষেত্রে এটি তিনটি expression নিবে । exp1 লুপ শুরু হওয়ার সাথে সাথেই একবার execute হবে।
+এর পর প্রত্যেক লুপ এর শুরুতে exp2 চেক করবে এটি true নাকি false । যদি true হয় তাহলে লুপ এ যাবে এবং কোড গুলো রান করবে ।
+false হলে লুপ শেষ হয়ে যাবে ।
+লুপ এর শেষ এ expr3 execute হবে।
+
+```php
+for ($i = 1; $i <= 5; $i++) {
+    echo $i. "<br>";
+}
+```
+output:
+```
+1
+2
+3
+4
+5
 ```
